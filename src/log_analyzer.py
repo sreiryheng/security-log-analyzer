@@ -8,7 +8,7 @@ import matplotlib.pyplot as plt
 # 1. CONFIGURATION
 # ==========================================================
 
-LOG_FILE = "logs/auth.log"
+LOG_FILE = "logs/sample_auth.log"
 ALERT_FILE = "logs/security_alerts.log"
 SUMMARY_FILE = "logs/security_summary.txt"
 IP_REPORT_FILE = "logs/suspicious_ip_report.csv"
