@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+
+# IDE
+.vscode/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Personal and local log data
+logs/auth.log
+logs/security_alerts.log
+
+# Generated reports and charts
+logs/security_summary.txt
+logs/suspicious_ip_report.csv
+logs/*.png
+
+# Environment variables
+.env
+
