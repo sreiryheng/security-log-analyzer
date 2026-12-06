@@ -26,7 +26,7 @@ A Python-based cybersecurity project that analyzes authentication logs to identi
 security-log-analyzer/
 │
 ├── logs/
-│   └── auth.log
+│   └── sample_auth.log
 │
 ├── src/
 │   └── log_analyzer.py
@@ -80,13 +80,13 @@ Run the analyzer from the project root:
 python src/log_analyzer.py
 ```
 
-The program reads authentication data from:
+The program reads sample authentication data from:
 
 ```text
-logs/auth.log
+logs/sample_auth.log
 ```
 
-The input file should contain comma-separated values in this order:
+The input file contains comma-separated values in this order:
 
 ```text
 timestamp,ip_address,username,status
@@ -95,13 +95,13 @@ timestamp,ip_address,username,status
 Example:
 
 ```text
-2026-12-05 08:20:45,192.168.1.105,admin,FAILED
-2026-12-05 08:20:50,192.168.1.105,admin,FAILED
-2026-12-05 08:20:55,192.168.1.105,admin,FAILED
-2026-12-05 08:21:00,192.168.1.105,admin,FAILED
+2026-12-05 08:20:45,192.0.2.10,administrator,FAILED
+2026-12-05 08:20:50,192.0.2.10,administrator,FAILED
+2026-12-05 08:20:55,192.0.2.10,administrator,FAILED
+2026-12-05 08:21:00,192.0.2.10,administrator,FAILED
 ```
 
-The analyzer uses configurable thresholds to identify suspicious patterns.
+The analyzer uses configurable thresholds to identify suspicious patterns, such as repeated failed login attempts and rapid authentication attempts.
 
 ## Generated Reports
 
@@ -130,4 +130,4 @@ This project helped me practice:
 
 ## Disclaimer
 
-This project is intended for educational purposes and uses sample authentication log data. Its detection rules are threshold-based and do not establish that an account or IP address is malicious. It is not a production security monitoring system.
+This project is intended for educational purposes and uses sample authentication log data. The included IP addresses are reserved for documentation and example use. Detection rules are threshold-based and do not establish that an account or IP address is malicious. This project is not a production security monitoring system.
